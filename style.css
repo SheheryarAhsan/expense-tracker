@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #CAD2C5;
+    color: #84A98C;
+    font-family: Sen, sans-serif;
+    font-size: 1.5rem;
+    min-height: 70vh;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    user-select: none;
+}
+
+h1 {
+    margin-top: 15px;
+
+}
+
+.container {
+    background-color: #2F3E46;
+    border-radius: 10px;
+    color: #B5D0B3;
+    width: 90%;
+    max-width: 800px;
+    min-height: 50vh;
+    margin-top: 15vh;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+form {
+    width: 95%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input {
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+    height: 40px;
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    outline: none;
+    box-sizing: border-box;
+    letter-spacing: 0.05rem;
+}
+
+input:valid {
+    border: 2px solid green;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
+
+
+button {
+    cursor: pointer;
+    color: white;
+    background: #000000cc;
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    min-width: 63px;
+    padding: 10px;
+    margin-left: 5px;
+    font-family: inherit;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+button svg {
+    pointer-events: none;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+#expense-list {
+    color: white;
+    align-self: flex-start;
+    margin-top: 30px;
+    list-style: none;
+    width: 100%;
+}
+
+.item {
+    background-color: #52796F;
+    margin: 7px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.item-data {
+    /* background-color: red; */
+    width: 88%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.item button {
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#total {
+    align-self: flex-end;
+    margin-right: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        margin-top: 4vh;
+        width: 97%;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+
+    }
+
+    input {
+        max-width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .item{
+    margin: 7px 7px;
+    }
+}

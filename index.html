@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Expense Tracker</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+        <form id="expense-form">
+            <input type="text" id="expense-name" placeholder="Expense name" required autocomplete="off">
+            <input type="number" id="expense-amount" placeholder="Amount" required autocomplete="off">
+            <button type="submit">Add</button>
+        </form>
+        <h2>Expenses</h2>
+        <ul id="expense-list">
+            <!-- Expenses will be dynamically added here -->
+        </ul>
+        <div id="total">
+            <p>Total:<span id="total-amount">$0.00</span></p>
+        </div>
+    </div>
+</body>
+
+</html>
